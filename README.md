@@ -1,67 +1,29 @@
-# 👋 Hi, I'm Khayson
+# Hi, I'm Khayson 👋
 
-💻 Full-Stack Developer | Laravel Specialist | Mobile App Builder
+**Full-stack and mobile developer in Ghana, building as Khay Studios.** I make software for local problems: mobile money, farming, churches and schools. Most of it is Laravel on the server and Flutter or Kotlin on the phone.
 
----
+## What I'm building
 
-## 🚀 About Me
-I’m a developer focused on building real-world systems that solve practical problems.  
-I specialize in backend development with Laravel and I’m expanding into mobile and modern frontend technologies.
+| Project | What it is | Built with |
+|---|---|---|
+| [**Celer**](https://github.com/khayson/church-presenter) | Free church presentation software that finds Bible verses as the preacher speaks, in English and Twi | Rust, Tauri, Svelte |
+| [**SikaLink**](https://github.com/khayson/sikalink-releases) | Mobile money in one swipe for Ghana's agents. It stops at the PIN | Kotlin, Jetpack Compose |
+| [**AkuafoLinks**](https://github.com/khayson/akuafolinks-app) | A marketplace connecting farmers and buyers through local agents | Laravel, Flutter |
+| [**Habit System**](https://github.com/khayson/habit-system) | An offline-first habit tracker without the guilt | Laravel, Flutter |
 
-- 🔧 Currently building scalable web apps and APIs  
-- 📱 Exploring mobile development with Flutter  
-- 🌐 Working on systems like USSD integrations, blogs, and multi-tenant platforms  
-- 🎯 Goal: Become a top-tier software engineer and build impactful digital products  
+## More work
 
----
+- [**Schoolbook Supply System**](https://github.com/khayson/schoolbook-system): stock, orders and credit for a schoolbook wholesaler
+- [**Tipper Truck**](https://github.com/khayson/tippertruck): sand delivery ordering for Ghana's construction industry
+- [**StreamVault**](https://github.com/khayson/movies): movie and TV discovery and tracking
+- [**Khay Trader**](https://github.com/khayson/khay-trader): a backtester and paper-trading bot with strict risk limits
 
-## 🧠 Tech Stack
+## Tools I use
 
-### Backend
-- PHP (Laravel 11/12)
-- REST APIs
-- MySQL
+**Backend:** PHP, Laravel, Livewire, Filament, MySQL, PostgreSQL<br>
+**Mobile:** Flutter, Dart, Kotlin, Jetpack Compose<br>
+**Also:** Rust, Svelte, TypeScript, Python, Tailwind CSS
 
-### Frontend
-- HTML, CSS, JavaScript
-- React (learning & integrating)
+## Get in touch
 
-### Mobile
-- Flutter (with SQLite & upcoming cloud sync)
-
-### Tools & Others
-- Git & GitHub  
-- VS Code  
-- Postman  
-- Linux / Server Deployment  
-
----
-
-## 📌 Current Projects
-- 🏥 Hospital Appointment System (Multi-hospital support)
-- 🛒 Blog + E-commerce Platform (Laravel-based)
-- 📱 Flutter Notes App (v2 with cloud sync coming)
-- 📡 USSD Payment & Airtime Distribution System (*161# integration)
-
----
-
-## 🤝 Open to Collaboration
-I’m open to working on:
-- Laravel projects  
-- API development  
-- Mobile + backend integrations  
-- Real-world problem-solving systems  
-
----
-
-## 📫 Reach Me
-- WhatsApp: 0547222206  
-
----
-
-## ⚡ Fun Fact
-I don’t just write code — I build systems that people actually use.
-
----
-
-> “Consistency beats talent when talent doesn’t work.”
+I'm open to Laravel, API and mobile work. WhatsApp: 0547222206
